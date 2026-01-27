@@ -29,7 +29,7 @@ logger.info( `Anzahl der Datensätze beim Programmstart: ${anzahl}` );
  *
  * @param {string} iataCode IATA-Code der Fluglinie
  *
- * @return {Fluglinie|undefined} Fluglinie-Objekt, wenn Fluglinie gefunden wurde,
+ * @return {Fluglinie|null} Fluglinie-Objekt, wenn Fluglinie gefunden wurde,
  *                               ansonsten `undefined`.
  */
 function readFluglinie( iataCode ) {
