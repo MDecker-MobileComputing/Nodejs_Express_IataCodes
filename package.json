@@ -1,5 +1,5 @@
 {
-  "name": "nodejs_express_unterscheidungszeichen",
+  "name": "nodejs_express_iatacodes",
   "version": "1.0.0",
   "description": "REST-API zur Abfrage von Fluglinien-Codes",
   "author": "MDecker-MobileComputing",
