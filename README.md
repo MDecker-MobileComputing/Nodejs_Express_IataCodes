@@ -8,6 +8,11 @@ werden können.
 
 <br>
 
+Es gibt auch eine Variante dieses Programms, dass *SQLite* statt *LowDB* für die Persistenz verwendet,
+siehe [hier](https://github.com/MDecker-MobileComputing/Nodejs_Express_IataCodesMitSQLite).
+
+<br>
+
 | Beschreibung             | **URL-Pfad**                  | `GET` | `POST` | `PUT` | `PATCH` | `DELETE` |
 | -----------------------  | ----------------------------- | ----- | ------ | ----- | ------- | -------- |
 | Ressource  "Fluglinie"   | `/api/v1/fluglinie/:iataCode` | X     |        | X     | X       | X        |
@@ -43,3 +48,4 @@ See the [LICENSE file](LICENSE.md) for license rights and limitations (BSD 3-Cla
 for the files in this repository.
 
 <br>
+
