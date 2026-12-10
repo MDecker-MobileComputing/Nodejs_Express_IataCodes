@@ -1,8 +1,8 @@
 
-import logging       from "logging";
+import createLogger  from "logging";
 import { Fluglinie } from './fluglinie.js';
 
-const logger = logging.default( "datenbank" );
+const logger = createLogger( "datenbank" );
 
 
 /**
