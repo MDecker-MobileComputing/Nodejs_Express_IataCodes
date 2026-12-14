@@ -6,7 +6,7 @@
   "license": "BSD-3-Clause",
   "type": "module",
   "dependencies": {
-    "express": "^4.22.3",
+    "express": "^5.3.0",
     "logging": "^4.2.0"
   },
   "scripts": {

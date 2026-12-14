@@ -16,5 +16,5 @@ routenRegistrieren( app );
 
 
 app.listen( PORT_NUMMER,
-    () => { logger.info( `Web-Server auf Port ${PORT_NUMMER} gestartet.` ); }
-  );
+            () => { logger.info( `Web-Server auf Port ${PORT_NUMMER} gestartet.` ); }
+          );

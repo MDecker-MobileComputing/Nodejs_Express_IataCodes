@@ -2,10 +2,12 @@ name: Node.js Code Check
 on:
   push:
     branches: [ master ]
-  workflow_dispatch: # Button für manuelles Auslösen der Pipeline    
+  workflow_dispatch: # Button für manuelles Auslösen der Pipeline
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
     - uses: actions/checkout@v7
     - name: Node.js einrichten
